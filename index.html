@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Joyeux anniversaire Sylvie</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Vision board de l'onglet courant -->
+  <div id="fond" class="fond" aria-hidden="true"></div>
+
+  <!-- Écran d'entrée -->
+  <section id="entree" class="entree">
+    <span class="ballon-entree b1" aria-hidden="true"></span>
+    <span class="ballon-entree b2" aria-hidden="true"></span>
+    <span class="ballon-entree b3" aria-hidden="true"></span>
+    <span class="ballon-entree b4" aria-hidden="true"></span>
+    <form id="porte-site" class="porte-site" autocomplete="off" hidden>
+      <label id="porte-site-question" class="porte-site-question" for="porte-site-champ"></label>
+      <input id="porte-site-champ" class="porte-site-champ" type="text" placeholder="Ta réponse…" autocapitalize="off" spellcheck="false">
+      <button class="porte-site-ok" type="submit" aria-label="Valider">→</button>
+      <p class="porte-site-erreur" aria-live="polite"></p>
+    </form>
+    <button id="btn-entree" class="btn-entree" type="button"></button>
+  </section>
+
+  <!-- Site -->
+  <div id="app" class="app" hidden>
+    <main id="contenu" class="contenu"></main>
+    <div class="barre-bas">
+      <a id="btn-retour" class="btn-flottant btn-retour" href="#accueil" hidden>← Retour</a>
+    </div>
+  </div>
+
+  <!-- Fenêtre (rébus / vidéo) -->
+  <div id="modale" class="modale" hidden>
+    <div class="modale-voile" data-fermer></div>
+    <div class="modale-boite" role="dialog" aria-modal="true">
+      <button class="modale-fermer" type="button" data-fermer aria-label="Fermer">✕</button>
+      <div id="modale-contenu"></div>
+    </div>
+  </div>
+
+  <canvas id="confettis" class="confettis" aria-hidden="true"></canvas>
+
+  <script src="amis.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
